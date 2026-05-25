@@ -1,0 +1,6 @@
+{
+  "name": "Amaravati Auto Clicker",
+  "description": "Automate, filter, and simulate rideshare accepts with detailed pricing and rating criteria.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
